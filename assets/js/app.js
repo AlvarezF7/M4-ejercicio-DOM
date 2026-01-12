@@ -30,20 +30,18 @@ function repetir() {
 }
 repetir();
 
-//--------------------- Funcion cambio de color-------
+//---------Funcion cambio de color-------
 
 const btnAplicar = document.getElementById('aplicar');
 const inputColor = document.getElementById('color');
 const parrafo = document.querySelector('.parrafo');
 
 btnAplicar.addEventListener("click", () => {
-  // Crear etiqueta mark
-  const mark = document.createElement("mark");
 
-  // Pasar el texto del párrafo al mark
+  const mark = document.createElement("mark");
+ 
   mark.textContent = parrafo.textContent;
 
-  // Aplicar color elegido
   mark.style.backgroundColor = inputColor.value;
 
   parrafo.textContent = "";

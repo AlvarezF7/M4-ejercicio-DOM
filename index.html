@@ -24,6 +24,7 @@
             </div>
             <section class="two"> <!--  aqui va el resultado--></section>
         </section>
+  <!---------------- Ejercicio 2------------->   
         <section class="one">
             <h3>Ejercicio 2</h3>
             <div class="field">
@@ -33,37 +34,43 @@
             </div>
             <div class="botones">         
                 <button type="button" class="btn" id="aplicar">Aplicar</button>
-            </div>
-            
+            </div>  
         </section>
+        <!---------------- Ejercicio 3------------->
         <section class="one">
             <h3>Ejercicio 3</h3>
             <div class="field">
                 <label for="numOne">Ingresa un numero:</label>
-                <input id="numOne"type="number" value="number"  >
+                <input id="numOne"type="number"   >
             </div>
              <div class="field">
                 <label for="numTwo">Ingresa otro numero:</label>
-                <input id="numTwo" type="number" value="number">
+                <input id="numTwo" type="number" >
             </div>
             <div class="botones">         
                 <button type="button" class="btn" id="calcular">Calcular</button>
             </div>
-            <section class="two"> <!--  aqui va el resultado--></section>
+            <section class="two" id="result"> 
+                <ul id="results"></ul>
+            </section>
         </section>
+ 
+        <!---------------- Ejercicio 4------------->       
         <section class="one">
             <h3>Ejercicio 4</h3>
             <div class="field">
                 <label for="words">Ingresa una oración:</label>
-                <input type="text" value="text" id="words" >
+                <input type="text"  id="words" >
                 
             </div>
             <div class="botones">         
                 <button type="button" class="btn" id="invertir">Invertir</button>
             </div>
-            <section class="two"> <!--  aqui va el resultado--></section>
+            <section class="two" id="showResult"> <!--  aqui va el resultado--></section>
         </section>
     </div>
     <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/calcular.js"></script>
+    <script src="./assets/js/invertir.js"></script>
 </body>
 </html>
